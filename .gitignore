@@ -1,0 +1,9 @@
+# backups e dados exportados do app
+backup-*.json
+*.csv
+
+# sistema/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
