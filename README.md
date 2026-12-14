@@ -29,7 +29,7 @@ O app segue o guia de marca do Estaleiro Juruá:
 - **Cores principais** — Azul `#15156c` (Pantone 2146 C) e Branco `#ffffff`, presentes em toda a interface: menu lateral azul com o logo branco horizontal e fundo branco/cinza.
 - **Cores secundárias** — Caramelo `#ca8d5b` (Pantone 722 C) nos botões de ação e destaques; Azul Sobretom `#2e2b90` (Pantone 2736 C) na hierarquia sobre o azul (item ativo do menu, grafismos); Cinza Claro `#ececec` (Pantone Cool Gray 1 C) na hierarquia sobre o branco.
 - **Logo e símbolo** — logo branco horizontal no menu (172 px, acima do mínimo de 50 px do guia), símbolo branco sobre azul no favicon e logo azul horizontal no cabeçalho dos documentos impressos (RDO, medições, relatórios), tudo em SVG embutido no arquivo único.
-- **Tipografia** — títulos em Ofelia Display Light em caixa alta e texto corrido em Ofelia Text, conforme o guia. A fonte Ofelia enviada é uma versão trial de uso pessoal, então ela **não é embutida nem redistribuída** no app: se a Ofelia estiver instalada no computador, o app a usa; caso contrário, cai para Arial, a fonte de sistema prevista no próprio guia. Para embutir a fonte de forma definitiva, é preciso a licença comercial da família Ofelia.
+- **Tipografia** — fonte original do app (system-ui), com títulos em caixa alta e destaques em caramelo. A Ofelia prevista no guia não é usada porque a versão enviada não tem os caracteres acentuados.
 
 Quem já usava o app mantém todos os dados: a chave de armazenamento local (`gestao-obras`) não mudou. Nome, cor, logo e skin continuam editáveis em Configurações → Personalizar; “Restaurar o padrão” volta para a identidade Juruá.
 

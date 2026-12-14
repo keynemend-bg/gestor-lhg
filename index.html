@@ -695,15 +695,9 @@ table.t tbody tr.sel td{background:color-mix(in srgb,var(--c) 7%,var(--sf))}
    Secundárias: Caramelo #ca8d5b (722 C, call to action e destaques),
    Azul Sobretom #2e2b90 (grafismos/hierarquia sobre o Azul) e
    Cinza Claro #ececec (grafismos/hierarquia sobre o Branco).
-   Tipografia: Ofelia Display Light em caixa alta nos títulos, destaques
-   em caramelo; Ofelia Text Regular no texto corrido. A fonte enviada é
-   trial de uso pessoal, por isso não é embutida/redistribuída: usa-se a
-   Ofelia instalada no computador (local) e, sem ela, a Arial — fonte de
-   sistema prevista no próprio guia. */
-@font-face{font-family:"Ofelia Display";src:local("Ofelia Display Light"),local("OfeliaDisplayTrial-Light"),local("Ofelia Display");font-weight:300;font-style:normal;font-display:swap}
-@font-face{font-family:"Ofelia Display";src:local("Ofelia Display Regular"),local("OfeliaDisplayTrial-Regular"),local("Ofelia Display");font-weight:400;font-style:normal;font-display:swap}
-@font-face{font-family:"Ofelia Text";src:local("Ofelia Text Regular"),local("OfeliaTextTrial-Regular"),local("Ofelia Text");font-weight:400;font-style:normal;font-display:swap}
-@font-face{font-family:"Ofelia Text";src:local("Ofelia Text Bold"),local("OfeliaTextTrial-Bold"),local("Ofelia Text");font-weight:700;font-style:normal;font-display:swap}
+   Tipografia: fonte original do app (system-ui), com títulos em caixa
+   alta e destaques em caramelo. A Ofelia do guia não é usada porque a
+   versão enviada não tem os caracteres acentuados. */
 :root[data-skin="jurua"]{--jurua:#15156c;--jurua2:#2e2b90;--caramelo:#ca8d5b;--cinza:#ececec;
 --bg:color-mix(in srgb,var(--cinza) 55%,#fff);--sf:#fff;--sf2:color-mix(in srgb,var(--cinza) 45%,#fff);--sf3:var(--cinza);
 --ln:color-mix(in srgb,var(--jurua) 16%,#fff);--ln2:color-mix(in srgb,var(--jurua) 10%,#fff);
@@ -711,7 +705,7 @@ table.t tbody tr.sel td{background:color-mix(in srgb,var(--c) 7%,var(--sf))}
 --blue:var(--jurua2);--orange:var(--caramelo);--gray:var(--mu)}
 @media (prefers-color-scheme:dark){:root[data-skin="jurua"]:not([data-theme="light"]){--bg:color-mix(in srgb,var(--jurua) 55%,#000);--sf:color-mix(in srgb,var(--jurua) 72%,#000);--sf2:color-mix(in srgb,var(--jurua2) 45%,#000);--sf3:color-mix(in srgb,var(--jurua2) 60%,#000);--ln:color-mix(in srgb,var(--jurua2) 70%,#fff);--ln2:color-mix(in srgb,var(--jurua2) 55%,#000);--tx:#fff;--mu:color-mix(in srgb,#fff 72%,var(--jurua2));--mu2:color-mix(in srgb,#fff 58%,var(--jurua2));--blue:color-mix(in srgb,var(--jurua2) 45%,#fff);--orange:var(--caramelo)}}
 :root[data-skin="jurua"][data-theme="dark"]{--bg:color-mix(in srgb,var(--jurua) 55%,#000);--sf:color-mix(in srgb,var(--jurua) 72%,#000);--sf2:color-mix(in srgb,var(--jurua2) 45%,#000);--sf3:color-mix(in srgb,var(--jurua2) 60%,#000);--ln:color-mix(in srgb,var(--jurua2) 70%,#fff);--ln2:color-mix(in srgb,var(--jurua2) 55%,#000);--tx:#fff;--mu:color-mix(in srgb,#fff 72%,var(--jurua2));--mu2:color-mix(in srgb,#fff 58%,var(--jurua2));--blue:color-mix(in srgb,var(--jurua2) 45%,#fff);--orange:var(--caramelo)}
-:root[data-skin="jurua"] body{font-family:"Ofelia Text",Arial,"Helvetica Neue",sans-serif}
+:root[data-skin="jurua"] body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
 :root[data-skin="jurua"] ::selection{background:color-mix(in srgb,var(--caramelo) 45%,transparent)}
 :root[data-skin="jurua"] :focus-visible{outline-color:var(--caramelo)}
 /* menu lateral no Azul oficial, grafismo/hierarquia em Azul Sobretom */
@@ -720,7 +714,7 @@ table.t tbody tr.sel td{background:color-mix(in srgb,var(--c) 7%,var(--sf))}
 :root[data-skin="jurua"] .brand .lg{width:172px;height:auto;max-width:100%;border-radius:0;background:transparent;box-shadow:none}
 :root[data-skin="jurua"] .brand .lg.img{background:transparent;box-shadow:none;overflow:visible}
 :root[data-skin="jurua"] .brand .lg img{width:100%;height:auto;object-fit:contain}
-:root[data-skin="jurua"] .brand b{font-family:"Ofelia Display",Arial,sans-serif;font-weight:300;font-size:19px;text-transform:uppercase;letter-spacing:.14em;color:#fff}
+:root[data-skin="jurua"] .brand b{font-weight:700;font-size:19px;text-transform:uppercase;letter-spacing:.14em;color:#fff}
 :root[data-skin="jurua"] .brand small{color:color-mix(in srgb,var(--caramelo) 72%,#fff);font-size:11.5px}
 :root[data-skin="jurua"] .navh{color:color-mix(in srgb,var(--caramelo) 78%,#fff);letter-spacing:.12em}
 :root[data-skin="jurua"] .nav a{color:color-mix(in srgb,#fff 84%,var(--jurua2));border-radius:4px}
@@ -730,16 +724,16 @@ table.t tbody tr.sel td{background:color-mix(in srgb,var(--c) 7%,var(--sf))}
 :root[data-skin="jurua"] .nav a .ct{background:var(--caramelo);color:var(--jurua)}
 :root[data-skin="jurua"] .nav a .kbk{color:color-mix(in srgb,#fff 70%,var(--jurua2));border-color:var(--jurua2);background:transparent}
 :root[data-skin="jurua"] .sbf .stor{border-color:var(--jurua2);color:color-mix(in srgb,#fff 70%,var(--jurua2))}
-/* títulos Ofelia Display Light em caixa alta, destaque caramelo */
-:root[data-skin="jurua"] .top h1{font-family:"Ofelia Display",Arial,sans-serif;font-weight:300;text-transform:uppercase;letter-spacing:.06em;font-size:21px;color:var(--jurua)}
+/* títulos em caixa alta, destaque caramelo */
+:root[data-skin="jurua"] .top h1{font-weight:700;text-transform:uppercase;letter-spacing:.06em;font-size:21px;color:var(--jurua)}
 :root[data-skin="jurua"][data-theme="dark"] .top h1{color:#fff}
 @media (prefers-color-scheme:dark){:root[data-skin="jurua"]:not([data-theme="light"]) .top h1{color:#fff}}
 :root[data-skin="jurua"] .top{border-bottom:2px solid var(--caramelo)}
-:root[data-skin="jurua"] .card>.hd h3,:root[data-skin="jurua"] .md .mh h3,:root[data-skin="jurua"] .dw h2{font-family:"Ofelia Display",Arial,sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.05em}
+:root[data-skin="jurua"] .card>.hd h3,:root[data-skin="jurua"] .md .mh h3,:root[data-skin="jurua"] .dw h2{font-weight:400;text-transform:uppercase;letter-spacing:.05em}
 :root[data-skin="jurua"] .card>.hd h3{font-size:14.5px}
 :root[data-skin="jurua"] .kpi .kl{text-transform:uppercase;letter-spacing:.07em;font-size:11.5px}
 :root[data-skin="jurua"] .kpi .kl .ki{color:var(--caramelo);background:color-mix(in srgb,var(--caramelo) 16%,transparent);border-radius:4px}
-:root[data-skin="jurua"] .kpi .kv{font-family:"Ofelia Display",Arial,sans-serif;font-weight:300;font-size:29px;color:var(--jurua)}
+:root[data-skin="jurua"] .kpi .kv{font-weight:750;font-size:29px;color:var(--jurua)}
 :root[data-skin="jurua"][data-theme="dark"] .kpi .kv{color:#fff}
 @media (prefers-color-scheme:dark){:root[data-skin="jurua"]:not([data-theme="light"]) .kpi .kv{color:#fff}}
 /* cantos retos, como os ícones da marca; call to action em Caramelo */
@@ -750,9 +744,8 @@ table.t tbody tr.sel td{background:color-mix(in srgb,var(--c) 7%,var(--sf))}
 :root[data-skin="jurua"] .btn.pri:hover{background:color-mix(in srgb,var(--caramelo) 88%,#000);border-color:color-mix(in srgb,var(--caramelo) 88%,#000)}
 :root[data-skin="jurua"] .sw input:checked+span{background:var(--caramelo);border-color:var(--caramelo)}
 :root[data-skin="jurua"] .rng input,:root[data-skin="jurua"] .itm td input[type=checkbox]{accent-color:var(--caramelo)}
-:root[data-skin="jurua"] .doc{font-family:"Ofelia Text",Arial,sans-serif}
 :root[data-skin="jurua"] .doc .dh{border-bottom:3px solid var(--jurua)}
-:root[data-skin="jurua"] .doc .dh h1{font-family:"Ofelia Display",Arial,sans-serif;font-weight:300;text-transform:uppercase;letter-spacing:.04em;color:var(--jurua)}
+:root[data-skin="jurua"] .doc .dh h1{font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--jurua)}
 :root[data-skin="jurua"] .doc h2{color:var(--jurua)}
 :root[data-skin="jurua"] .doc th{background:var(--cinza)}
 
